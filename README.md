@@ -5,6 +5,25 @@ repetition algorithm** to schedule word reviews based on recall quality.
 
 ---
 
+## 📸 Screenshots
+
+### ➕ Add Word
+![Add Word](./assets/Add_word.png)
+
+### 🔁 Review Session
+![Review](./assets/Review.png)
+
+### 📊 History
+![History1](./assets/History_1.png)
+
+![History2](./assets/History_2.png)
+
+
+### 📅 Schedule
+![Schedule](./assets/Schedule.png)
+
+---
+
 ## Tech Stack
 
 | Layer     | Technology                            |
@@ -208,3 +227,5 @@ python sdk_usage.py
 | Add Word  | Add new vocabulary with definition & language    |
 | Schedule  | Visual upcoming review calendar (cards)          |
 | History   | Stats: accuracy %, streak, difficult words table |
+
+
