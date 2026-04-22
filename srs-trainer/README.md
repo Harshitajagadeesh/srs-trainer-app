@@ -208,3 +208,4 @@ python sdk_usage.py
 | Add Word  | Add new vocabulary with definition & language    |
 | Schedule  | Visual upcoming review calendar (cards)          |
 | History   | Stats: accuracy %, streak, difficult words table |
+
